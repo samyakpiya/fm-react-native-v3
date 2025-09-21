@@ -1,10 +1,10 @@
-import { StyleSheet, View, Text, TouchableOpacity } from "react-native";
-import { theme } from "../theme";
+import { StyleSheet, View, Text } from "react-native";
+import { theme } from "../../theme";
 
-export default function CounterScreen() {
+export default function HistoryScreen() {
   return (
     <View style={styles.container}>
-      <Text style={styles.text}>Counter</Text>
+      <Text style={styles.text}>History</Text>
     </View>
   );
 }
