@@ -36,7 +36,7 @@ type CountdownStatus = {
 
 export default function CounterScreen() {
   const { width } = useWindowDimensions();
-  const confettiRef = useRef<ConfettiCannon>(undefined);
+  const confettiRef = useRef<ConfettiCannon>(null);
 
   const [isLoading, setIsLoading] = useState(true);
   const [countdownState, setCountdownState] =
